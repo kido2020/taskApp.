@@ -13,7 +13,6 @@
 <body>
   <div class="container">
     <h2 class="text-center mb-4">👥 Multi-User Task & Report App</h2>
-
     <!-- Login Section -->
     <div id="loginSection">
       <h4>Login</h4>
